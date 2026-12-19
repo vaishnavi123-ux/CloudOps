@@ -5,6 +5,7 @@ const helmet = require("helmet");
 const mongoose = require("mongoose");
 
 const authRoutes = require("./routes/authRoutes");
+const incidentRoutes = require("./routes/incidentRoutes");
 
 const errorHandler =
     require("./middleware/errorMiddleware");
@@ -32,6 +33,7 @@ app.get("/api/health", (req, res) => {
 });
 
 // Authentication routes
+
 const authLimiter = rateLimit({
     windowMs: 15 * 60 * 1000,
     limit: 50,
@@ -44,6 +46,7 @@ const authLimiter = rateLimit({
 });
 
 app.use("/api/auth", authLimiter, authRoutes);
+app.use("/api/incidents", incidentRoutes);
 
 // Unknown routes
 app.use((req, res) => {
