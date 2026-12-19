@@ -1,39 +1,113 @@
-# CloudOps Testing Documentation
 
-## Testing Environment
+# CloudOps – Testing Documentation
 
-- Frontend: React and Vite
-- Backend: Node.js and Express
+## 1. Testing Objective
+
+The objective of testing is to verify application functionality, authentication, authorization, input validation, API integration, and error handling.
+
+## 2. Testing Environment
+
+- Operating System: Windows
+- Frontend: React.js and Vite
+- Backend: Node.js and Express.js
 - Database: MongoDB Atlas
-- Tools: Postman and browser
+- API Testing Tool: Postman
+- Browser: Google Chrome
+- Development Environment: Visual Studio Code
 
-## Test Cases
+## 3. Backend API Testing
 
-| Test Case | Expected Result | Actual Result |
-|---|---|---|
-| User registration | Account created | Pending verification |
-| User login | JWT token returned | Pending verification |
-| Duplicate registration | 409 Conflict | Pending verification |
-| Incorrect password | 401 Unauthorized | Pending verification |
-| Missing JWT token | 401 Unauthorized | Pending verification |
-| Create incident | 201 Created | Passed |
-| View incidents | 200 OK | Pending verification |
-| Update incident | 200 OK | Pending verification |
-| Delete incident | 200 OK | Pending verification |
-| Search incidents | Matching results | Pending verification |
-| Filter incidents | Filtered results | Pending verification |
-| Dashboard statistics | Correct incident counts | Pending verification |
-| Cross-user access | Unauthorized incident inaccessible | Pending verification |
-| Logout | Session removed | Pending verification |
-| Frontend production build | Successful build | Pending verification |
+| ID | Test Case | Expected Result | Actual Result |
+|---|---|---|---|
+| API01 | Health check | 200 OK | Pending |
+| API02 | User registration | 201 Created | Pending |
+| API03 | Valid login | 200 OK with JWT | Pending |
+| API04 | Invalid login | Authentication rejected | Pending |
+| API05 | Missing JWT | 401 Unauthorized | Pending |
+| API06 | Create incident | 201 Created | Pass |
+| API07 | Retrieve incidents | 200 OK | Pending |
+| API08 | Retrieve incident details | 200 OK | Pending |
+| API09 | Update incident | 200 OK | Pending |
+| API10 | Delete incident | 200 OK | Pending |
+| API11 | Search incidents | Matching results | Pending |
+| API12 | Filter incidents | Filtered results | Pending |
+| API13 | Dashboard statistics | Correct counts | Pending |
+| API14 | Invalid incident data | Validation error | Pending |
+| API15 | Access another user's incident | Access denied | Pending |
 
-## Known Limitations
+## 4. Frontend Functional Testing
 
-- The application uses manual incident reporting rather than automated cloud infrastructure monitoring.
-- The current version uses user-specific incident management rather than organization-wide role-based access.
-- JWT sessions are stored in browser local storage for this prototype.
-- Automated test coverage is limited unless additional automated tests are implemented.
+| ID | Test Case | Expected Result | Actual Result |
+|---|---|---|---|
+| UI01 | Open login page | Login form displayed | Pending |
+| UI02 | Register user | Account created | Pending |
+| UI03 | Login successfully | Dashboard displayed | Pending |
+| UI04 | Incorrect password | Error message displayed | Pending |
+| UI05 | Create incident | Incident added | Pending |
+| UI06 | View incident | Details displayed | Pending |
+| UI07 | Edit incident | Changes saved | Pending |
+| UI08 | Delete incident | Incident removed | Pending |
+| UI09 | Search incidents | Matching incidents displayed | Pending |
+| UI10 | Filter incidents | Correct filtered results | Pending |
+| UI11 | Dashboard statistics | Correct incident counts | Pending |
+| UI12 | Empty form submission | Validation displayed | Pending |
+| UI13 | Refresh authenticated page | Session retained | Pending |
+| UI14 | Logout | Redirect to login | Pending |
+| UI15 | Open protected page after logout | Access denied | Pending |
 
-## Conclusion
+## 5. Code Quality Testing
 
-Update this section after completing the final application tests.
+Run the following commands from the frontend directory:
+
+```bash
+npm run lint
+npm run build
+```
+
+| Test | Result |
+|---|---|
+| ESLint | Pending |
+| Production build | Pending |
+
+## 6. Testing Evidence
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Incident Management
+
+![Incidents](screenshots/incidents.png)
+
+### Create Incident
+
+![Create Incident](screenshots/create-incident.png)
+
+### Search and Filtering
+
+![Filters](screenshots/search-filter.png)
+
+### Validation
+
+![Validation](screenshots/validation.png)
+
+## 7. Known Limitations
+
+- Automated cloud monitoring is not implemented.
+- Organization-wide role-based access is not implemented.
+- Automated test coverage is limited.
+- Testing primarily uses manual API and browser-based verification.
+
+## 8. Testing Summary
+
+Total test cases executed: [Enter actual count]
+
+Passed: [Enter actual count]
+
+Failed: [Enter actual count]
+
+Pending: [Enter actual count]
+
+## 9. Conclusion
+
+[Summarize the actual testing results and remaining limitations.]
