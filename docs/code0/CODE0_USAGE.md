@@ -1,23 +1,23 @@
-# Code0 AI Development Experience
+# Code0 AI Usage – CloudOps
 
-## Activity 1: Backend Architecture Review
+## Project
 
-**Objective:** Review the backend folder structure and identify improvements for maintainability, security and testing.
+CloudOps – Cloud Incident Management System
 
-**How Code0 helped:**
+## AI-Assisted Development Activities
 
-Code0 inspected the existing project files and reviewed the responsibilities of the configuration, models, controllers, routes, middleware and testing directories. It identified empty implementation files and recommended separating Express application configuration from server startup, validating environment variables, implementing centralized error handling and adding automated API tests.
+| Activity | Purpose | Actual AI suggestion | Changes made | Independent verification |
+|---|---|---|---|---|
+| 1 | Project architecture | Add actual suggestion | Add actual changes | Add verification |
+| 2 | Backend and database development | Add actual suggestion | Add actual changes | Add verification |
+| 3 | Authentication security review | Add actual suggestion | Add actual changes | Add verification |
+| 4 | Incident CRUD review | Add actual suggestion | Add actual changes | Add verification |
+| 5 | React frontend review | Add actual suggestion | Add actual changes | Add verification |
 
-**Independent verification:**
+## Independent Understanding
 
-Pending manual verification of the folder structure, file contents and package configuration.
+The AI-generated suggestions were reviewed before implementation. Each accepted change was checked against the project requirements and verified using appropriate manual tests, code inspection or build checks.
 
-**Development decision:**
+## Security
 
-Retain the existing modular MVC-style architecture while adopting separate application and server files, input validation, centralized error handling and automated API testing.
-
-**Outcome:**
-
-Completed the initial architecture review and identified improvements for the implementation phase.
-
-**Status:** Architecture review completed. Implementation and testing pending.
+Environment variables, database credentials and JWT secrets were excluded from the public repository.

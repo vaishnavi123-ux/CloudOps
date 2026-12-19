@@ -1,37 +1,39 @@
-# CloudOps API Testing Report
+# CloudOps Testing Documentation
 
 ## Testing Environment
 
-- Backend: Node.js and Express.js
+- Frontend: React and Vite
+- Backend: Node.js and Express
 - Database: MongoDB Atlas
-- API Testing Tool: Postman
-- Base URL: http://localhost:5000
+- Tools: Postman and browser
 
-## Authentication Test Cases
+## Test Cases
 
-| Test Case | Expected Status | Result |
+| Test Case | Expected Result | Actual Result |
 |---|---|---|
-| User registration | 201 | Pending |
-| Duplicate registration | 409 | Pending |
-| Invalid email | 400 | Pending |
-| Short password | 400 | Pending |
-| Missing required fields | 400 | Pending |
-| Valid login | 200 | Pending |
-| Incorrect password | 401 | Pending |
-| Unregistered email | 401 | Pending |
-| Valid JWT token | 200 | Pending |
-| Missing JWT token | 401 | Pending |
-| Invalid JWT token | 401 | Pending |
-| Unknown API endpoint | 404 | Pending |
-
-## Database Verification
-
-- User document storage: Pending
-- Password hashing: Pending
-- Email uniqueness: Pending
+| User registration | Account created | Pending verification |
+| User login | JWT token returned | Pending verification |
+| Duplicate registration | 409 Conflict | Pending verification |
+| Incorrect password | 401 Unauthorized | Pending verification |
+| Missing JWT token | 401 Unauthorized | Pending verification |
+| Create incident | 201 Created | Passed |
+| View incidents | 200 OK | Pending verification |
+| Update incident | 200 OK | Pending verification |
+| Delete incident | 200 OK | Pending verification |
+| Search incidents | Matching results | Pending verification |
+| Filter incidents | Filtered results | Pending verification |
+| Dashboard statistics | Correct incident counts | Pending verification |
+| Cross-user access | Unauthorized incident inaccessible | Pending verification |
+| Logout | Session removed | Pending verification |
+| Frontend production build | Successful build | Pending verification |
 
 ## Known Limitations
 
-- Manual API testing has been planned using Postman.
-- Automated integration testing will be implemented in a later development phase.
-- Password reset and email verification are not currently implemented.
+- The application uses manual incident reporting rather than automated cloud infrastructure monitoring.
+- The current version uses user-specific incident management rather than organization-wide role-based access.
+- JWT sessions are stored in browser local storage for this prototype.
+- Automated test coverage is limited unless additional automated tests are implemented.
+
+## Conclusion
+
+Update this section after completing the final application tests.
